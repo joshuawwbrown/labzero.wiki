@@ -1,8 +1,18 @@
 # What does this do?
 
-# Root
+* Prompts you to set your time zone
+* Updates, upgrades, and dist-upgrades your linux distro using APT
+* Sets up unattended-upgrades for security packages
+* Installs the ntp daemon
+* Installs fail2ban
+* Installs and configures UFW
+* Installs Nginx
+* Installs core dev tools (git, perl, c, etc)
+* Creates and sets up the "zero" user
 
-Everything here is meant to be run as root. You have to be in the /root directory. It is assumed that you cloned the **labzero** repo into your root directory
+# Be Root
+
+Everything here is meant to be run as root. You have to be in the /root directory. It is assumed that you cloned the **labzero** repo into your root directory. This setup is meant to run on a spankin' new virtual machine. If being root freaks you out, you can switch to sudo-ing when you are done running this.
 
 # Using the Quick Setup
 
