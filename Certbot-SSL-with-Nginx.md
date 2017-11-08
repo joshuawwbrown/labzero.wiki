@@ -1,3 +1,15 @@
+## ROOT
+
+Everything here is meant to be run as root. You have to be in the /root directory. It is assumed that you cloned the **labzero** repo into your root directory.
+
+### Set your domain name
+
+Set your domain name for certbot. This is just what the labzero script package uses, 
+
+```
+echo "yourDomain.com" > domain.txt
+```
+
 ### Htdocs Directory
 
 If you don't have an app cloned yet, make a placeholder (skip this if you cloned your app into /home/zero already)
@@ -17,14 +29,6 @@ bash labzero/certbot.sh
 ### Check your domain and nginx
 
 Make sure your domain resolves and you see 'zero'
-
-### Set your domain name
-
-Next, set your domain name for certbot:
-
-```
-echo "yourDomain.com" > domain.txt
-```
 
 ### Run CertBot
 
