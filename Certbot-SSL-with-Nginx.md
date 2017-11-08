@@ -1,6 +1,10 @@
-## ROOT
+# What is this?
 
-Everything here is meant to be run as root. You have to be in the /root directory. It is assumed that you cloned the **labzero** repo into your root directory.
+This is not a general guide to using CertBot! This is a guide to my streamlined certbot setup, which is meant for Ubuntu 16.04.x. To use this, you need to clone the labzero repo into /root as explain in [How to use LabZero](https://github.com/joshuawwbrown/labzero/wiki/How-to-use-LabZero:-Ubuntu-16.04-Quick-Setup)
+
+### Root
+
+Everything here is meant to be run as root. You have to be in the /root directory. It is assumed that you cloned the **labzero** repo into your root directory
 
 ### Set your domain name
 
