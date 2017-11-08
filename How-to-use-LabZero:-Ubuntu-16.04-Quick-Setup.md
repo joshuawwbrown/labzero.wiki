@@ -23,7 +23,7 @@ git clone https://github.com/joshuawwbrown/labzero.git
 bash labzero/setup.sh
 ```
 
-# Adding dev stuff 
+# Adding APP support services 
 
 For full dev stack (node, npm, pm2, mongo):
 
