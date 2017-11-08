@@ -39,7 +39,7 @@ certbot certonly --webroot -w /home/zero/app/htdocs -d $(domain.txt)
 Install a new SSL friendly Nginx config:
 
 ```
-bash labzero/installSsl.sh
+bash labzero/sslConfig.sh
 ```
 ### Automate renewals with cron
 
