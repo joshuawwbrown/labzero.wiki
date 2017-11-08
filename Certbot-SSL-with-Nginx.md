@@ -15,10 +15,7 @@ echo "yourDomain.com" > domain.txt
 If you don't have an app cloned yet, make a placeholder (skip this if you cloned your app into /home/zero already)
 
 ```
-mkdir /home/zero/app
-mkdir /home/zero/app/htdocs
-echo 'zero' > app/htdocs/index.html
-chown -R zero.zero /home/zero/app
+bash labzero/htdocsTemp.sh
 ```
 
 ### Install CertBot:
