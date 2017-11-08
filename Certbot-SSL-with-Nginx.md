@@ -25,5 +25,6 @@ certbot certonly --webroot -w /home/zero/app/htdocs -d $(domain.txt)
 
 And install a new SSL friendly Nginx config:
 
+```
 bash labzero/installSsl.sh
-
+```
