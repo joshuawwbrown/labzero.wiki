@@ -1,3 +1,6 @@
 Clone the public LabZero repository
 
-`apt-get install -y git-core; git clone git@github.com:joshuawwbrown/labzero.git`
+`
+https://github.com/joshuawwbrown/labzero.git
+bash labzero/setup.sh
+`
