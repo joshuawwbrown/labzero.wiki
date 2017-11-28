@@ -31,11 +31,34 @@ docker build -t PROJECTNAME .
 
 A run command (**run.sh**)
  - Replace **LOCAL_APP_PATH** with your local path to the your dev repo
- - Replace **PROJECTNAME** with the app name:
+ - Replace **PROJECTNAME** with the app name
+ - Replace 8300 with the LOCAL port to connecto to port 80 on your docker
 
 ```
 #!/bin/bash
 
 docker run --rm -p 8300:80 -v /LOCAL_APP_PATH:/home/zero/app -it PROJECTNAME bash
 ```
+
+This will:
+ - mount LOCAL_APP_PATH under /home/zero/app in your _docker container_
+ - start nginx on your _docker container_
+ - su to the **zero** user
+ 
+It will not start your app! You need to do this yourself with:
+
+```
+nodemon srvr/appServer.js
+```
+
+##
+
+So if you use these settings:
+
+LOCAL_APP_PATH | PROJECTNAME | PORT 
+--- | --- | ---
+/home/bobjones/bobsApp | bobsApp | 8300
+
+Then your docker **Nginx** port 80 will be reachable at
+```http://localhost:8300```
 
