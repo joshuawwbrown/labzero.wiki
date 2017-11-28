@@ -8,30 +8,33 @@ Everything here is meant to be run as root. You have to be in the /root director
 
 ### Set your domain name
 
-Set your domain name for certbot. This specifies the name for the **labzero** script to use: 
+Set your domain name for the **certbot** setup. You need to do this in the `/root` directory. This specifies the name for the **labzero** script to use: 
 
 ```
 echo "yourDomain.com" > domain.txt
 ```
 
-You need to do this in the `/root` directory. 
-
 ### Htdocs Directory
 
-If you don't have an app cloned yet, make a placeholder (skip this if you cloned your app into /home/zero already)
+If you already have a **zero** app cloned, then it should have an htdocs directory, and you don't need to do this step. If you don't have an app cloned yet, make a placeholder (skip this if you cloned your app into /home/zero already). This script will make an 'htdocs' directory under /home/zero/app. 
 
 ```
 bash labzero/htdocsTemp.sh
 ```
 
-### Install CertBot:
+### Install and run CertBot:
+
+This script will install **CertBot**, create a temporary **NginX** default config (saving the old one), and install a high quality _dhparam_ file for SSL. Then it will restart **NginX**.
 
 ```
 bash labzero/certbot.sh
 ```
+
 ### Check your domain and nginx
 
-Make sure your domain resolves and you see 'zero'
+- Point a browser to your domain
+- Make sure you use your full domain name, not localhost or your IP
+- Make sure the domain resolves and you see 'zero'
 
 ### Run CertBot
 
@@ -42,12 +45,20 @@ certbot certonly --webroot -w /home/zero/app/htdocs -d $(domain.txt)
 ```
 ### Update your nginx config
 
-Install a new SSL friendly Nginx config:
+Install an SSL friendly **Nginx** config that uses your new certs.
 
 ```
 bash labzero/sslConfig.sh
 ```
-### Automate renewals with cron
+
+### Check out your SSL setup:
+
+You can use this tool to try it out:
+
+[SSL Labs](https://www.ssllabs.com/ssltest/)
+
+
+### Automate cert renewals with cron
 
 Once you are done, automate your SSL Cert renewal by adding this to your crontab with **crontab -e**:
 
