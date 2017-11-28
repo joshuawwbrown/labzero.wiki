@@ -1,4 +1,4 @@
-# What does this do?
+## What does this do?
 
 * Prompts you to set your time zone
 * Updates, upgrades, and dist-upgrades your linux distro using APT
@@ -10,28 +10,35 @@
 * Installs core dev tools (git, perl, c, etc)
 * Creates and sets up the "zero" user
 
-# Be Root
+## Be Root
 
-Everything here is meant to be run as root. You have to be in the /root directory. It is assumed that you cloned the **labzero** repo into your root directory. This setup is meant to run on a spankin' new virtual machine. If being root freaks you out, you can switch to sudo-ing when you are done running this.
+Everything here is meant to be run as root. You should be in the /root directory. This setup is meant to run on a spankin' new virtual machine. If being root freaks you out, you can switch to sudo-ing when you are done running this.
 
-# Using the Quick Setup
+## Using the Quick Setup
 
-Clone the public LabZero repository and run the setup script.
+ - Clone the **labzero** repo into your root directory
+ - Run the setup script
+ - Configure the time zone (when asked)
+ - Enjoy a drink while it does the work
+
+Like this:
 
 ```
 git clone https://github.com/joshuawwbrown/labzero.git
 bash labzero/setup.sh
 ```
 
-# Adding APP support services 
+## Adding APP support services
 
-For full dev stack (node, npm, pm2, mongo):
+After the install install, you can install a development stack. The **labzero** repo has two versions:
+
+(1) full dev stack (node, npm, pm2, mongo):
 
 ```
 bash labzero/fullDev.sh
 ```
 
-For dev stack without Mongo:
+(2) Minimal dev stack without Mongo:
 
 ```
 bash labzero/basicDev.sh
