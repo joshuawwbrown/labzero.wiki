@@ -30,7 +30,7 @@ bash labzero/setup.sh
 
 ## Adding APP support services
 
-After the install install, you can install a development stack. The **labzero** repo has two versions:
+After the install install, you can install a development stack. The **labzero** repo offers two versions:
 
 (1) full dev stack (node, npm, pm2, mongo):
 
