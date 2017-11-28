@@ -8,7 +8,7 @@ Everything here is meant to be run as root. You have to be in the /root director
 
 ### Set your domain name
 
-Set your domain name for certbot. This is just what the labzero script package uses, 
+Set your domain name for certbot. This specifies the name for the **labzero** script to use: 
 
 ```
 echo "yourDomain.com" > domain.txt
