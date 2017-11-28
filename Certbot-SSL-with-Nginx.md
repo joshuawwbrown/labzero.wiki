@@ -14,6 +14,8 @@ Set your domain name for certbot. This specifies the name for the **labzero** sc
 echo "yourDomain.com" > domain.txt
 ```
 
+You need to do this in the `/root` directory. 
+
 ### Htdocs Directory
 
 If you don't have an app cloned yet, make a placeholder (skip this if you cloned your app into /home/zero already)
