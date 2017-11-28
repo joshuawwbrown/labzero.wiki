@@ -8,6 +8,10 @@ Attach to a running container:
 
 `docker attach <name or id>`
 
+Kill a running container:
+
+`docker kill <name or id>`
+
 ## Samples
 
 A sample [Dockerfile](https://github.com/joshuawwbrown/labzero/blob/master/Dockerfile)
