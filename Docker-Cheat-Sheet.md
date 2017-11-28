@@ -12,6 +12,10 @@ Kill a running container:
 
 `docker kill <name or id>`
 
+## Docker engine full docs:
+
+Here: [Docker Reference](https://docs.docker.com/engine/reference/run/)
+
 ## Samples
 
 A sample [Dockerfile](https://github.com/joshuawwbrown/labzero/blob/master/Dockerfile)
