@@ -36,6 +36,6 @@ A run command (**run.sh**)
 ```
 #!/bin/bash
 
-docker run --rm -p 8300:80 -v /LOCAL_APP_PATH:/home/zero/app -it cbclms bash
+docker run --rm -p 8300:80 -v /LOCAL_APP_PATH:/home/zero/app -it PROJECTNAME bash
 ```
 
