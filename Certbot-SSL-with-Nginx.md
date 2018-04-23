@@ -41,7 +41,7 @@ bash labzero/certbot.sh
 Run certbot to grab your new SSL cert:
 
 ```
-certbot certonly --webroot -w /home/zero/app/htdocs -d $(domain.txt)
+certbot certonly --webroot -w /home/zero/app/htdocs -d $(cat domain.txt)
 ```
 ### Update your nginx config
 
