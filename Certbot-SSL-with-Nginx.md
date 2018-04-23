@@ -34,7 +34,7 @@ bash labzero/certbot.sh
 
 - Point a browser to your domain
 - Make sure you use your full domain name, not localhost or your IP
-- Make sure the domain resolves and you see 'zero'
+- Make sure the domain resolves and you see the name of your domain
 
 ### Run CertBot
 
