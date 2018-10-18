@@ -6,8 +6,12 @@ Here's google's overview:
 
 # My notes on the Process
 
-First, sign in to your developers console:
-
-[Cloud Console](https://console.cloud.google.com)
-
+* Sign in to your developers console: [Cloud Console](https://console.cloud.google.com)
+* Create a project (top left, just to the right of "Google Cloud Platform")
+* Select the project
+* Create and OAuth client ID
+* Configure consent screen and add an authorized domain
+* Save the OAuth Consent page
+* Choose Web Application
+* Add your Javascript origins: http://yourdomain.com, https://yourdomain.com, http://localhost:XXXX (The localhost is if you want to test the app using local development)
 
