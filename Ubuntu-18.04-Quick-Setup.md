@@ -1,3 +1,7 @@
+## Note on 16.04 / 18.04
+
+This script set was written for 16.04. It has been tested and also works on 18.04.
+
 ## What does this do?
 
 * Prompts you to set your time zone
