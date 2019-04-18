@@ -69,7 +69,7 @@ cp /root/labzero/timeStamp.sh /root
 Then add the update and restart to your **root** cronttab:
 
 ```
-# Renew certbot certs and restart nginx every friday eveneing
+# Renew certbot certs and restart nginx every friday evening
 0 20 * * 5 certbot renew -n 2>&1 | /root/timeStamp.sh >> /root/certbot.log
 0 21 * * 5 /etc/init.d/nginx restart 2>&1 | /root/timeStamp.sh >> /root/certbot.log
 ```
