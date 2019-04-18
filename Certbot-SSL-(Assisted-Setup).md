@@ -60,8 +60,19 @@ You can use this tool to try it out:
 
 ### Automate cert renewals with cron
 
-Once you are done, automate your SSL Cert renewal by adding this to your crontab with **crontab -e**:
+
+
+Once you are done, automate your SSL Cert renewal. First, copy my timeStamp script from labzero so your cron tasks will have timestamps:
 
 ```
-0 3 * * 7 certbot renew -n --post-hook "service nginx restart" 2>&1 >> /root/certbot.log
+cp /root/labzero/timeStamp.sh /root
+```
+
+
+Then add an update and restart to your **root** cronttab:
+
+```
+# Renew certbot certs and restart nginx every friday eveneing
+0 20 * * 5 certbot renew -n 2>&1 | /root/timeStamp.sh >> /root/certbot.log
+0 21 * * 5 /etc/init.d/nginx restart 2>&1 | /root/timeStamp.sh >> /root/certbot.log
 ```
