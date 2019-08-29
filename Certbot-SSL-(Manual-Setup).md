@@ -16,7 +16,7 @@ Your domain needs to be pointed at your server. Make sure you can see your index
 
 ### Install certbot
 
-The basic setup script now includes certbot install, but in case you ran an older version, you can re-install it like this:
+The basic setup script **now includes certbot install**, but in case you ran an older version, you can re-install it like this:
 
 ```
 add-apt-repository ppa:certbot/certbot
