@@ -32,18 +32,10 @@ git clone https://github.com/joshuawwbrown/labzero.git
 bash labzero/setup.sh
 ```
 
-## Adding APP support services
+## Adding MongoDB
 
-After the install install, you can install a development stack. The **labzero** repo offers two versions:
-
-(1) full dev stack (node, npm, pm2, mongo):
+After the install install, you can install mongoDB 4.2 locally if you want:
 
 ```
-bash labzero/fullDev.sh
-```
-
-(2) Minimal dev stack without Mongo:
-
-```
-bash labzero/basicDev.sh
+bash labzero/installMongo.sh
 ```
