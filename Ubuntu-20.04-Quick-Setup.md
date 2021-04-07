@@ -1,6 +1,6 @@
-## Note on 16.04 / 18.04
+## Notes on 20.04
 
-This script set was written for 16.04. It has been tested and also works on 18.04.
+This script set was tested with Ubuntu 20.04 on Apr &, 2021
 
 ## What does this do?
 
@@ -9,10 +9,15 @@ This script set was written for 16.04. It has been tested and also works on 18.0
 * Sets up unattended-upgrades for security packages
 * Installs the ntp daemon
 * Installs fail2ban
-* Installs and configures UFW
+* Installs and configures UFW for http/https/ssh
 * Installs Nginx
+* Adds 
 * Installs core dev tools (git, perl, c, etc)
 * Creates and sets up the "zero" user
+* Installs NodeJs LTS Version
+* Installs pm2, gulp, nodemon
+* Creates a zero user, makes a cert for it
+* Copies authorized_keys from root to zero
 
 ## Be Root
 
