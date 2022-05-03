@@ -30,11 +30,18 @@ Everything here is meant to be run as root. You should be in the /root directory
  - Configure the time zone (when asked)
  - Enjoy a drink while it does the work
 
-Like this:
+#### Ubuntu 20.04:
 
 ```
 git clone https://github.com/joshuawwbrown/labzero.git
 bash labzero/setup.sh
+```
+
+#### Ubuntu 22.04:
+
+```
+git clone https://github.com/joshuawwbrown/labzero.git
+bash labzero/setup22.sh
 ```
 
 ## Adding MongoDB
