@@ -19,9 +19,12 @@ Your domain needs to be pointed at your server. Make sure you can see your index
 The basic setup script **now includes certbot install**, but in case you ran an older version, you can re-install it like this:
 
 ```
-add-apt-repository ppa:certbot/certbot
-apt-get update
-apt-get -y install certbot
+sudo snap install core
+sudo snap refresh core
+sudo apt remove certbot
+sudo snap install --classic certbot
+sudo ln -s /snap/bin/certbot /usr/bin/certbot
+
 cp /root/labzero/dhparam.pem /etc/ssl/dhparam.pem
 ```
 ### Get a cert
