@@ -32,7 +32,7 @@ cp /root/labzero/dhparam.pem /etc/ssl/dhparam.pem
 To get your cert, you need to invoke certbot with your domain name and the path to your htdocs (change this path and the domain name before running this command):
 
 ```
-certbot certonly --webroot -w /home/zero/app/htdocs -d $(YOURDOMAIN.txt)
+certbot certonly --webroot -w /home/zero/app/htdocs -d MYDOMAIN.com
 ```
 
 ### Set up your nginx or apache config:
