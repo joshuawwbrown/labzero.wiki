@@ -49,16 +49,19 @@ service nginx restart
 ```
 ### Automate cert renewals with cron
 
-Once you have it tested and working, set a Cron Job to auto renew your cert and restart Nginx every Friday night. First, copy my timeStamp script from labzero so your cron tasks will have timestamps:
+You can query the status of the timer with systemctl:
+
+`sudo systemctl status snap.certbot.renew.service`
+
+Output:
 
 ```
-cp /root/labzero/timeStamp.sh /root
+○ snap.certbot.renew.service - Service for snap application certbot.renew
+     Loaded: loaded (/etc/systemd/system/snap.certbot.renew.service; static)
+     Active: inactive (dead)
+TriggeredBy: ● snap.certbot.renew.timer
 ```
 
-Then add the update and restart to your **root** cronttab:
+To test the renewal process, you can do a dry run with certbot:
 
-```
-# Renew certbot certs and restart nginx every friday evening
-0 20 * * 5 certbot renew -n 2>&1 | /root/timeStamp.sh >> /root/certbot.log
-0 21 * * 5 /etc/init.d/nginx restart 2>&1 | /root/timeStamp.sh >> /root/certbot.log
-```
+`sudo certbot renew --dry-run`
