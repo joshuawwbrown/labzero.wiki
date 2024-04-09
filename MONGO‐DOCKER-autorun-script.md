@@ -2,18 +2,39 @@
 
 ## A start/run bash script
 
-Run this at the command line to create or restart a mongo docker
+This little bash script will start up a docker running the latest production version of Mongo, with a persistent data directory in your home directory. It will create the data directory if it does not exist.
+
 
 ``` bash
 #!/bin/bash
 
 # Directory where your persistent data will be stored
-DATA_DIRECTORY="/Users/joshuabrown/project1/mongodata"
+DATA_DIRECTORY="~/mongodata"
+
+# Expand the path to the full absolute path
+DATA_DIRECTORY=$(eval echo $DATA_DIRECTORY)
 
 # Other options
 CONTAINER_NAME="mongo-dev"
 MONGO_IMAGE="mongo:latest"
 MONGO_PORT="27017:27017"
+
+# Ensure the data directory exists, is a directory, and is writable
+if [ ! -d "$DATA_DIRECTORY" ]; then
+    echo "Data directory $DATA_DIRECTORY does not exist. Attempting to create it..."
+    mkdir -p "$DATA_DIRECTORY"
+    if [ $? -ne 0 ]; then
+        echo "Failed to create data directory. Please check your permissions."
+        exit 1
+    fi
+fi
+
+if [ ! -w "$DATA_DIRECTORY" ]; then
+    echo "Data directory $DATA_DIRECTORY is not writable. Please check your directory permissions."
+    exit 1
+fi
+
+echo "Data directory $DATA_DIRECTORY is ready."
 
 # Check if the container exists
 container_exists=$(docker ps -a --format "{{.Names}}" | grep -w "$CONTAINER_NAME")
