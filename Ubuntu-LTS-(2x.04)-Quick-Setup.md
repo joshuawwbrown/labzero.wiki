@@ -44,6 +44,13 @@ git clone https://github.com/joshuawwbrown/labzero.git
 bash labzero/setup22.sh
 ```
 
+#### Ubuntu 24.04:
+
+```
+git clone https://github.com/joshuawwbrown/labzero.git
+bash labzero/setup24.sh
+```
+
 ## Adding MongoDB
 
 After the install install, you can install mongoDB 4.2 locally if you want:
