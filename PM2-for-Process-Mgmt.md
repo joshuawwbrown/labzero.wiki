@@ -27,3 +27,32 @@ Adding timestamps:
 ```
 pm2 start foo.js --merge-logs --log-date-format="YYYY-MM-DD HH:mm:ss"
 ```
+
+## Log Rotation
+
+To set up log rotation, you can do something like this:
+
+`sudo pm2 logrotate -u zero`
+
+This will create a config file called:
+
+`/etc/logrotate.d/pm2-zero`
+
+Then edit the file to look like this:
+
+```
+/home/zero/.pm2/pm2.log /home/zero/.pm2/logs/*.log {
+        su zero zero
+        rotate -1
+        size 10M
+        maxage 400
+        missingok
+        notifempty
+        nocompress
+        copytruncate
+        dateext
+        create 0640 zero zero
+        olddir /home/zero/.pm2/logs/old
+        createolddir 0750 zero zero
+}
+```
