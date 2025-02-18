@@ -8,7 +8,7 @@ This will create a config file called:
 
 `/etc/logrotate.d/pm2-zero`
 
-Then edit the file to look like this:
+Then replace the contents of that file with this:
 
 ```
 /home/zero/.pm2/pm2.log /home/zero/.pm2/logs/*.log {
@@ -30,7 +30,7 @@ Then edit the file to look like this:
 Explanation:
 
 ```
-  su zero zero  (run as the zero user and group. replace with you user name)
+  su zero zero  (run as the zero user and group. replace with your user name)
   rotate -1  (don't rename old files 1, 2, 3, etc)
   size 10M  (rotate files when they hit 10M)
   maxage 400  (delete files when they are 400 days old)
